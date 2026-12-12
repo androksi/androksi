@@ -19,7 +19,7 @@ I wrote my first lines of code back in **2008 ~ 2012**, as a kid, scripting for 
 ##### Tools
 
 <p>
-  <img height="32" src="https://skillicons.dev/icons?i=vscode,git,github,figma,netlify,powershell&perline=10" />
+  <img height="32" src="https://skillicons.dev/icons?i=vscode,git,github,figma,netlify,supabase,powershell&perline=10" />
 </p>
 
 ##### OS
